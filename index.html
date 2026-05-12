@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganhe Dinheiro com Instagram | Método Felipenor</title>
+    <link rel="icon" type="image/png" href="https://cdn3d.iconscout.com/3d/premium/thumb/dinheiro-7465555-6043911.png">
+    
+    <!-- Tailwind CSS para design moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #3b82f6 0%, transparent 70%),
+                        radial-gradient(circle at bottom left, #1d4ed8 0%, transparent 70%);
+        }
+        #video-popup {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 320px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        .floating-note {
+            pointer-events: none;
+            position: fixed;
+            z-index: 9999;
+            animation: floatUp 1.5s ease-out forwards;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-50px) scale(1.5); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <img src="https://cdn3d.iconscout.com/3d/premium/thumb/dinheiro-7465555-6043911.png" class="w-8 h-8" alt="Logo">
+                <span class="font-extrabold text-xl tracking-tight text-blue-600">INSTA<span class="text-slate-800">CASH</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#como-funciona" class="text-sm font-medium hover:text-blue-600 transition-colors">Como Funciona</a>
+                <a href="#requisitos" class="text-sm font-medium hover:text-blue-600 transition-colors">Requisitos</a>
+                <a href="#formulario" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">Começar Agora</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden bg-slate-900 text-white py-20 lg:py-32 hero-gradient">
+            <div class="container mx-auto px-4 relative z-10 text-center">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-sm font-bold mb-6">
+                    Oportunidade Única: R$ 10 a R$ 100 por conta
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+                    Transforme contas de <span class="text-blue-400">Instagram</span> <br class="hidden md:block"> em dinheiro vivo no seu PIX.
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10">
+                    Crie fã-clubes (FC) profissionais para famosos e receba pagamentos diretos. Simples, rápido e sem limites de criação.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#formulario" class="w-full sm:w-auto bg-blue-500 hover:bg-blue-400 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-xl shadow-blue-500/20">
+                        Quero começar a ganhar
+                    </a>
+                    <a href="#como-funciona" class="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white px-8 py-4 rounded-xl font-bold text-lg border border-slate-700 transition-all">
+                        Como funciona?
+                    </a>
+                </div>
+                
+                <!-- Trust Stats -->
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-3 gap-8 border-t border-slate-800 pt-12 max-w-3xl mx-auto">
+                    <div>
+                        <p class="text-3xl font-bold text-white">R$ 10,00</p>
+                        <p class="text-slate-400 text-sm uppercase tracking-wider">Mínimo por conta</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-white">R$ 100,00+</p>
+                        <p class="text-slate-400 text-sm uppercase tracking-wider">Bônus por qualidade</p>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <p class="text-3xl font-bold text-white">PIX</p>
+                        <p class="text-slate-400 text-sm uppercase tracking-wider">Pagamento Instantâneo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Funciona -->
+        <section id="como-funciona" class="py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4">Passo a Passo para o Lucro</h2>
+                    <p class="text-slate-600 max-w-xl mx-auto">Siga estas etapas simples para garantir que sua conta seja aprovada e paga rapidamente.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Step 1 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative group hover:bg-white hover:shadow-2xl hover:shadow-slate-200 transition-all">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">1</div>
+                        <h3 class="text-xl font-bold mb-4">Crie o E-mail Outlook</h3>
+                        <p class="text-slate-600 mb-4">Toda conta deve ser criada com um e-mail novo do Outlook.com para garantir a segurança da transferência.</p>
+                        <a href="https://outlook.live.com/" target="_blank" class="text-blue-600 font-semibold flex items-center gap-1 hover:underline">
+                            Ir para Outlook <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative group hover:bg-white hover:shadow-2xl hover:shadow-slate-200 transition-all">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">2</div>
+                        <h3 class="text-xl font-bold mb-4">Monte o Fã-Clube</h3>
+                        <p class="text-slate-600">Escolha um famoso, poste 12 fotos reais e coloque uma foto de perfil. Deixe claro na Bio que é apenas um FC.</p>
+                        <div class="mt-4 flex items-center gap-2 text-sm font-medium text-slate-500">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-green-500"></i> Exemplo: @fc_domi.deutscher
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 relative group hover:bg-white hover:shadow-2xl hover:shadow-slate-200 transition-all">
+                        <div class="w-12 h-12 bg-blue-600 text-white rounded-2xl flex items-center justify-center font-bold text-xl mb-6 group-hover:scale-110 transition-transform">3</div>
+                        <h3 class="text-xl font-bold mb-4">Envie e Receba</h3>
+                        <p class="text-slate-600">Preencha o formulário abaixo com os dados da conta e seu PIX. Assim que validado, o dinheiro cai na sua conta!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requisitos -->
+        <section id="requisitos" class="py-24 bg-slate-900 text-white overflow-hidden">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-extrabold mb-8">O que torna sua conta <span class="text-blue-400">valiosa?</span></h2>
+                        <ul class="space-y-6">
+                            <li class="flex gap-4">
+                                <div class="shrink-0 w-6 h-6 bg-blue-500/20 rounded-full flex items-center justify-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-blue-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Perfil Público Obrigatório</h4>
+                                    <p class="text-slate-400 text-sm">Não aceitamos contas privadas.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <div class="shrink-0 w-6 h-6 bg-blue-500/20 rounded-full flex items-center justify-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-blue-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Mínimo de 12 Publicações</h4>
+                                    <p class="text-slate-400 text-sm">Fotos variadas e sem repetições do mesmo famoso.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <div class="shrink-0 w-6 h-6 bg-blue-500/20 rounded-full flex items-center justify-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-blue-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Nome de Usuário Brasileiro</h4>
+                                    <p class="text-slate-400 text-sm">Use nomes reais, evite excesso de números ou palavras estrangeiras.</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4">
+                                <div class="shrink-0 w-6 h-6 bg-blue-500/20 rounded-full flex items-center justify-center">
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-yellow-400">DICA DE BÔNUS: Seguidores</h4>
+                                    <p class="text-slate-400 text-sm">Contas com mais de 15 seguidores e curtidas reais valem até R$ 100,00!</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 relative">
+                        <div class="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
+                        <div class="relative bg-slate-800 border border-slate-700 p-8 rounded-3xl shadow-2xl">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-yellow-400 to-pink-600 p-0.5">
+                                    <div class="w-full h-full rounded-full bg-slate-800 flex items-center justify-center">
+                                        <i data-lucide="instagram" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-bold">Exemplo de Perfil Ideal</p>
+                                    <p class="text-xs text-slate-400">Aprovado em 5 minutos</p>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="h-2 w-3/4 bg-slate-700 rounded"></div>
+                                <div class="h-2 w-1/2 bg-slate-700 rounded"></div>
+                                <div class="grid grid-cols-3 gap-2 pt-4">
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                    <div class="aspect-square bg-slate-700 rounded-lg"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário de Envio -->
+        <section id="formulario" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto">
+                    <div class="bg-white rounded-[2.5rem] shadow-2xl overflow-hidden border border-slate-100">
+                        <div class="bg-blue-600 p-8 text-center text-white">
+                            <h2 class="text-3xl font-bold mb-2">Enviar minha Conta</h2>
+                            <p class="text-blue-100 opacity-90">Preencha os dados abaixo com atenção.</p>
+                        </div>
+                        
+                        <form action="mailto:habbobluehost2021@gmail.com" enctype="text/plain" method="post" class="p-8 md:p-12 space-y-8">
+                            <!-- Dados do Instagram -->
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                                    <i data-lucide="instagram" class="w-5 h-5 text-pink-500"></i> Dados do Instagram
+                                </h3>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="space-y-2">
+                                        <label for="ig-username" class="text-sm font-semibold text-slate-700 ml-1">Usuário @</label>
+                                        <input id="ig-username" name="ig-username" required type="text" placeholder="ex: fc_famoso" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label for="ig-password" class="text-sm font-semibold text-slate-700 ml-1">Senha do IG</label>
+                                        <input id="ig-password" name="ig-password" required type="password" placeholder="••••••••" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr class="border-slate-100">
+
+                            <!-- Dados do Outlook -->
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                                    <i data-lucide="mail" class="w-5 h-5 text-blue-500"></i> E-mail de Criação (Outlook)
+                                </h3>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="space-y-2">
+                                        <label for="outlook-email" class="text-sm font-semibold text-slate-700 ml-1">E-mail</label>
+                                        <input id="outlook-email" name="outlook-email" required type="email" placeholder="seuemail@outlook.com" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all">
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label for="outlook-password" class="text-sm font-semibold text-slate-700 ml-1">Senha do E-mail</label>
+                                        <input id="outlook-password" name="outlook-password" required type="password" placeholder="••••••••" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr class="border-slate-100">
+
+                            <!-- Pagamento -->
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                                    <i data-lucide="wallet" class="w-5 h-5 text-green-500"></i> Onde você quer receber?
+                                </h3>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="space-y-2">
+                                        <label for="pix-key-type" class="text-sm font-semibold text-slate-700 ml-1">Tipo de Chave PIX</label>
+                                        <select id="pix-key-type" name="pix-key-type" required 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all bg-white">
+                                            <option value="">Selecione o tipo</option>
+                                            <option value="CPF">CPF</option>
+                                            <option value="telefone">Telefone</option>
+                                            <option value="e-mail">E-mail</option>
+                                            <option value="aleatorio">Chave Aleatória</option>
+                                        </select>
+                                    </div>
+                                    <div class="space-y-2">
+                                        <label for="pix-key" class="text-sm font-semibold text-slate-700 ml-1">Chave PIX</label>
+                                        <input id="pix-key" name="pix-key" required type="text" placeholder="Digite sua chave aqui" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Termos -->
+                            <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                                <div class="flex items-start gap-3 mb-4">
+                                    <input id="terms-agreement" name="terms-agreement" required type="checkbox" 
+                                        class="mt-1 w-5 h-5 rounded border-slate-300 text-blue-600 focus:ring-blue-500">
+                                    <label for="terms-agreement" class="text-sm font-medium text-slate-700 leading-relaxed">
+                                        Eu concordo com os termos e condições de uso do sistema.
+                                    </label>
+                                </div>
+                                <div class="text-[10px] text-slate-500 leading-relaxed h-24 overflow-y-auto pr-2 custom-scrollbar border-t border-slate-200 pt-3">
+                                    Eu concordo que só receberei meu pagamento assim que o Felipe conseguir retirar mais de R$ 10,00 da conta enviada por mim! E também, se a conta enviada por mim não sofrer nenhum bloqueio, pois se a conta for desativada, o Felipe não conseguirá o dinheiro, e se o Felipe não conseguir o dinheiro, ele não irá me pagar. E eu também concordo que não poderei usar nem a conta nem o email enviado por mim, pois essa conta do Instagram e o email o Felipe vai usar para ganhar dinheiro.
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full py-5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xl rounded-2xl shadow-xl shadow-blue-200 transition-all active:scale-[0.98]">
+                                Enviar e Receber Pagamento
+                            </button>
+                            
+                            <p class="text-center text-slate-400 text-xs">
+                                Seus dados são protegidos e usados apenas para a transferência da conta.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-2 mb-6">
+                <img src="https://cdn3d.iconscout.com/3d/premium/thumb/dinheiro-7465555-6043911.png" class="w-6 h-6" alt="Logo">
+                <span class="font-extrabold text-lg tracking-tight text-blue-600">INSTA<span class="text-slate-800">CASH</span></span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">
+                Copyright © 2023 - 2026 <strong>Ganhe Dinheiro com o Instagram</strong>. <br class="md:hidden"> Todos os direitos reservados.
+            </p>
+            <p class="text-slate-400 text-xs">
+                Criado por <a href="https://linkbio.co/felipenor" target="_blank" class="text-blue-500 hover:underline">Felipenor</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Video Popup -->
+    <div id="video-popup" class="hidden glass-card p-2 rounded-2xl shadow-2xl border border-slate-200">
+        <button id="close-btn" class="absolute -top-3 -right-3 w-8 h-8 bg-slate-900 text-white rounded-full flex items-center justify-center hover:bg-red-500 transition-colors shadow-lg z-50">
+            <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="aspect-video rounded-xl overflow-hidden bg-slate-900">
+            <iframe id="video-iframe" class="w-full h-full" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>
+        <div class="p-3">
+            <p class="text-xs font-bold text-slate-800">Videos do Felipenor</p>
+            <p class="text-[10px] text-slate-500">Inscreva - se no nosso canal do youtube.</p>
+        </div>
+    </div>
+
+    <!-- Background Musical Notes Container -->
+    <div id="musical-notes-container"></div>
+
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Configuração do Vídeo Popup
+        const videos = [
+            "QQWM2BujAaQ", "xj651GyzBKQ", "cgagjNsbf6U", "IGSyLs07wgc", 
+            "2DXvEutCUJ0", "277W6mWuE-o", "jvdw7L6yXz8", "ZgOYrcSPTLk", "lXqGlXhwi_4"
+        ];
+        
+        const video = videos[Math.floor(Math.random() * videos.length)];
+        const videoUrl = `https://www.youtube.com/embed/${video}?autoplay=1&mute=1`;
+        
+        const popup = document.getElementById("video-popup");
+        const iframe = document.getElementById("video-iframe");
+        const closeButton = document.getElementById("close-btn");
+
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                iframe.src = videoUrl;
+                popup.style.display = "block";
+                popup.classList.add('animate-bounce-in');
+            }, 3000); // Aparece após 3 segundos
+        });
+
+        closeButton.addEventListener("click", () => {
+            popup.style.display = "none";
+            // No original, ele abria o link. Mantendo o comportamento original:
+            window.open(`https://www.youtube.com/watch?v=${video}`, "_blank");
+        });
+
+        // Efeito de Notas Musicais (Versão mais moderna e discreta)
+        const notes = ["&#9833;", "&#9834;", "&#9835;", "&#9836;", "&#9837;", "&#9838;", "&#9839;"];
+        const colors = ["#3b82f6", "#60a5fa", "#93c5fd", "#bfdbfe", "#dbeafe"];
+        let lastX = 0;
+        let lastY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            // Só cria se o mouse mover significativamente
+            const dist = Math.hypot(e.pageX - lastX, e.pageY - lastY);
+            if (dist < 40) return;
+            
+            lastX = e.pageX;
+            lastY = e.pageY;
+
+            const note = document.createElement("div");
+            note.className = "floating-note text-xl";
+            note.style.left = e.pageX + "px";
+            note.style.top = e.pageY + "px";
+            note.style.color = colors[Math.floor(Math.random() * colors.length)];
+            note.innerHTML = notes[Math.floor(Math.random() * notes.length)];
+            
+            document.getElementById("musical-notes-container").appendChild(note);
+
+            setTimeout(() => {
+                note.remove();
+            }, 1500);
+        });
+
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
